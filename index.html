@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evolution of Computer Languages &amp; Programming | Dr. Alireza Kamali Dehkordi</title>
+  <meta name="description" content="Narrated 3-act Python animation by Dr. Alireza Kamali Dehkordi explaining early computing hardware, modern compiler-to-CPU execution, and practical Python coding." />
+  <meta name="author" content="Dr. Alireza Kamali Dehkordi" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:title" content="Evolution of Computer Languages & Programming" />
+  <meta property="og:description" content="Narrated 3-act animated breakdown of early hardware, compiler-to-CPU execution, and practical coding by Dr. Alireza Kamali Dehkordi." />
+  <meta property="og:type" content="video.other" />
+  <meta property="og:url" content="https://kamali-2025.github.io/evolution-of-computer-languages/" />
+
+  <!-- Google Video Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "Evolution of Computer Languages & Programming",
+    "description": "Narrated three-act visual animation illustrating how early computing evolved at the hardware level, how modern compilers translate source code into CPU silicon execution, and how practical Python code runs in real time.",
+    "uploadDate": "2026-12-16",
+    "duration": "PT30S",
+    "contentUrl": "https://github.io",
+    "embedUrl": "https://kamali-2025.github.io/evolution-of-computer-languages/",
+    "author": {
+      "@type": "Person",
+      "name": "Dr. Alireza Kamali Dehkordi"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --blue: #58a6ff;
+      --green: #3fb950;
+      --purple: #d2a8ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 2rem;
+      color: var(--blue);
+      margin-bottom: 0.5rem;
+    }
+    .author {
+      font-size: 1.05rem;
+      color: var(--green);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .video-wrapper {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+    video {
+      width: 100%;
+      border-radius: 8px;
+      display: block;
+      background: #000;
+    }
+    .acts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+    .act1 h2 { color: var(--blue); }
+    .act2 h2 { color: var(--green); }
+    .act3 h2 { color: var(--purple); }
+    .card p {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .links {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--blue);
+      color: #0d1117;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      margin: 0.25rem;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Evolution of Computer Languages &amp; Programming</h1>
+      <p class="author">Created by Dr. Alireza Kamali Dehkordi</p>
+      <p class="subtitle">
+        A narrated three-act visual animation generated entirely with Python, illustrating how computing evolved from mechanical punch cards and ENIAC cables to modern compilers, CPU registers, and real-time code execution.
+      </p>
+    </header>
+
+    <div class="video-wrapper">
+      <video controls preload="metadata">
+        <source src="coding_evolution_narrated.mp4" type="video/mp4" />
+        Your browser does not support the HTML5 video tag.
+      </video>
+    </div>
+
+    <section class="acts">
+      <div class="card act1">
+        <h2>Act I: Early Hardware Execution</h2>
+        <p>Explores how punch cards used mechanical brushes to read holes as binary signals (1s and 0s) and how ENIAC required physically routing coaxial cables between accumulator units.</p>
+      </div>
+      <div class="card act2">
+        <h2>Act II: Compiler &amp; CPU Pipeline</h2>
+        <p>Traces <code>x = 5 + 3</code> from source code and Abstract Syntax Tree (AST) down to x86-64 assembly (<code>MOV</code>, <code>ADD</code>), machine code, and live ALU register execution.</p>
+      </div>
+      <div class="card act3">
+        <h2>Act III: Practical Coding in Action</h2>
+        <p>Demonstrates a live Python loop (<code>for t in temps:</code>) with conditional logic (<code>if t &gt; 80:</code>), tracking real-time RAM variable updates and console output.</p>
+      </div>
+    </section>
+
+    <div class="links">
+      <a class="btn" href="https://github.com" target="_blank" rel="noopener">View Source Code on GitHub</a>
+      <a class="btn btn-outline" href="coding_evolution_narrated.mp4" download>Download MP4 Video</a>
+    </div>
+
+    <footer>
+      &copy; 2026 Dr. Alireza Kamali Dehkordi &bull; Built with Python, Matplotlib, OpenCV &amp; PyAV
+    </footer>
+  </div>
+</body>
+</html>
